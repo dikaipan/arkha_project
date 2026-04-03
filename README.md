@@ -36,7 +36,7 @@
 When disaster strikes, communication networks fail. When you're in remote locations, internet is unavailable. When infrastructure collapses, you need systems that work independently.
 
 **ARKHA is designed for:**
-- 🏚️ **Remote field operations** - Scientific expeditions, humanitarian missions,野外 survival
+- 🏚️ **Remote field operations** - Scientific expeditions, humanitarian missions,survival
 - 🚨 **Disaster response** - Earthquakes, floods, hurricanes where infrastructure is damaged
 - 📡 **Mesh networking** - LoRa-based community communication without cellular infrastructure
 - ⚡ **Complete offline operation** - 100% functionality without internet connectivity
