@@ -94,8 +94,8 @@ Legend: ✅ Fully offline | ⚡ Requires initial data/optional API
 
 ```bash
 # Clone the repository
-git clone https://github.com/your-username/arkha-dashboard.git
-cd arkha-dashboard
+git clone https://github.com/dikaipan/arkha_project.git
+cd arkha_project
 
 # Install dependencies
 npm install
@@ -352,8 +352,8 @@ limitations under the License.
 ## 📞 Support
 
 - **Documentation**: [docs/](docs/)
-- **Issues**: [GitHub Issues](https://github.com/your-username/arkha-dashboard/issues)
-- **Discussions**: [GitHub Discussions](https://github.com/your-username/arkha-dashboard/discussions)
+- **Issues**: [GitHub Issues](https://github.com/dikaipan/arkha_project/issues)
+- **Discussions**: [GitHub Discussions](https://github.com/dikaipan/arkha_project/discussions)
 
 ---
 
