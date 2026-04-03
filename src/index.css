@@ -17,7 +17,7 @@
     @apply bg-arkha-bg text-arkha-ink font-sans antialiased selection:bg-arkha-accent/20 selection:text-arkha-accent;
     letter-spacing: -0.01em;
   }
-  
+
   h1, h2, h3, h4, h5, h6 {
     @apply font-sans font-black tracking-tight uppercase;
   }
@@ -25,6 +25,36 @@
   /* Improve readability for mono text */
   .font-mono {
     @apply tracking-tighter;
+  }
+
+  /* Custom Scrollbar - Dark Theme */
+  ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: #0a0a0a;
+    border-left: 1px solid #1a1a1a;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: #2a2a2a;
+    border-radius: 0;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: #3a3a3a;
+  }
+
+  ::-webkit-scrollbar-corner {
+    background: #0a0a0a;
+  }
+
+  /* Firefox */
+  * {
+    scrollbar-width: thin;
+    scrollbar-color: #2a2a2a #0a0a0a;
   }
 }
 
