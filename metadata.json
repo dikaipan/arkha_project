@@ -1,0 +1,7 @@
+{
+  "name": "ARKHA Dashboard",
+  "description": "Autonomous Resilient Knowledge Hub & Arsenal - A digital survival infrastructure for offline communication, knowledge, and monitoring.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
